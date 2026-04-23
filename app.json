@@ -1,12 +1,16 @@
 {
   "expo": {
-    "name": "pioneer-cnc-mobile",
+    "name": "Pioneer CNC Mobile",
     "slug": "pioneer-cnc-mobile",
     "version": "1.0.0",
+    "scheme": "pioneercnc",
+    "plugins": [
+      "expo-dev-client",
+      "expo-notifications"
+    ],
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -16,15 +20,22 @@
       "supportsTablet": true
     },
     "android": {
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "package": "com.pioneercnc.mobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "534af654-fe87-4ed0-b477-b1e7678c6e42"
+      }
+    },
+    "owner": "pioneercnc"
   }
 }

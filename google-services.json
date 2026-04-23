@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164927542154",
+    "project_id": "pioneer-cnc-mobile",
+    "storage_bucket": "pioneer-cnc-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164927542154:android:b9fed7b6664cbdc68fee73",
+        "android_client_info": {
+          "package_name": "com.pioneercnc.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX0zbS4awiKK0oHz6kot22Wu_hQfcpATg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
